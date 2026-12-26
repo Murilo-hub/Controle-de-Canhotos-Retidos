@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Controle de canhotos retidos</title>
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="css/fonte.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="fora">
+    <header>
+      <p class="marca">
+        <span class="logo"
+          ><svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M4 3h16v18l-3-2-2.500 2-2.500-2-2.500 2L7 19l-3 2z" />
+            <path d="M8 8h8M8 12h5" /></svg></span
+        ><span class="nome">Canhotos retidos</span>
+      </p>
+      <nav aria-label="Telas">
+        <a href="#canhotos" id="n-canhotos"
+          ><svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M4 6h16M4 12h16M4 18h16" /></svg
+          >Canhotos</a
+        ><a href="#cadastro" id="n-cadastro"
+          ><svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 5v14M5 12h14" /></svg
+          >Adicionar</a
+        >
+      </nav>
+      <button id="abrePrecos" aria-label="Alterar valores" title="Alterar valores">
+        <svg
+          viewBox="0 0 24 24"
+          width="20"
+          height="20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="9" />
+          <path
+            d="M15 9.200c-.6-1-1.700-1.500-3-1.500-1.700 0-3 .8-3 2.100 0 3 6 1.500 6 4.400 0 1.300-1.300 2.100-3 2.100-1.400 0-2.500-.5-3.100-1.600M12 6v12"
+          /></svg
+        ><span>Alterar valores</span>
+      </button>
+      <button id="print" aria-label="Tirar print" title="Tirar print">
+        <svg
+          viewBox="0 0 24 24"
+          width="20"
+          height="20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M4 8h3l2-3h6l2 3h3v11H4z" />
+          <circle cx="12" cy="13" r="3.500" /></svg
+        ><span>Tirar print</span>
+      </button>
+      <button id="sair" aria-label="Sair" title="Sair">
+        <svg
+          viewBox="0 0 24 24"
+          width="20"
+          height="20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M10 4H5v16h5M15 8l4 4-4 4M19 12H9" /></svg
+        ><span>Sair</span>
+      </button>
+      <button id="tema" role="switch" aria-checked="false" aria-label="Modo escuro">
+        <span id="temaTxt">Modo claro</span
+        ><i
+          ><svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 3v1M12 20v1M3 12h1M20 12h1M5.600 5.600l.7.7M17.700 17.700l.7.7M5.600 18.400l.7-.7M17.700 6.300l.7-.7"
+            /></svg
+          ><svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M20 14.500A8.500 8.500 0 1 1 9.500 4a7 7 0 0 0 10.500 10.500z" /></svg
+        ></i>
+      </button>
+    </header>
+    <div id="t-login" hidden>
+      <div class="login">
+        <span class="logo"
+          ><svg
+            viewBox="0 0 24 24"
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M4 3h16v18l-3-2-2.500 2-2.500-2-2.500 2L7 19l-3 2z" />
+            <path d="M8 8h8M8 12h5" /></svg
+        ></span>
+        <h1>Canhotos retidos</h1>
+        <form id="fLogin">
+          <label>E-mail<input type="email" id="lEmail" autocomplete="username" required /></label>
+          <label>Senha<input type="password" id="lSenha" autocomplete="current-password" required /></label>
+          <button class="p" id="lEntrar">Entrar</button>
+          <p class="msg" id="lErro" role="alert" hidden></p>
+        </form>
+        <div id="semAcesso" hidden>
+          <p>Seu login funciona, mas ainda não foi liberado. Peça ao responsável para liberar seu acesso.</p>
+          <button id="sair2">Sair</button>
+        </div>
+      </div>
+    </div>
+    <main>
+      <section id="t-canhotos">
+        <div class="tit">
+          <h1>Canhotos retidos</h1>
+          <a class="btn y" href="#cadastro">Adicionar canhoto</a>
+        </div>
+        <div class="painel">
+          <div class="receber">
+            <h2>A receber</h2>
+            <p class="big" id="kReceber">–</p>
+            <div class="rosca">
+              <svg viewBox="0 0 120 120" width="120" height="120" aria-hidden="true">
+                <circle cx="60" cy="60" r="50" pathLength="100" fill="none" stroke="#ffcf0d" stroke-width="13" />
+                <circle
+                  id="arco"
+                  cx="60"
+                  cy="60"
+                  r="50"
+                  pathLength="100"
+                  fill="none"
+                  stroke="#ff3d54"
+                  stroke-width="13"
+                  stroke-dasharray="0 100"
+                  transform="rotate(-90 60 60)"
+                />
+              </svg>
+              <p><b id="arcoN">–</b>expirado</p>
+            </div>
+            <div class="duo">
+              <p class="x"><span>Expirados</span><b id="kExp">–</b><small id="kExpN"></small></p>
+              <p class="z"><span>No prazo</span><b id="kPrazo">–</b><small id="kPrazoN"></small></p>
+            </div>
+            <p class="pg" id="kPago"></p>
+          </div>
+          <div class="dev">
+            <h2>Maiores valores pendentes</h2>
+            <div id="top"></div>
+          </div>
+        </div>
+        <div class="lista">
+          <div class="ferr">
+            <label class="busca"
+              ><span class="so">Buscar</span
+              ><svg
+                viewBox="0 0 24 24"
+                width="20"
+                height="20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-4-4" /></svg
+              ><input type="search" id="busca" placeholder="Fornecedor ou número da carga"
+            /></label>
+            <div class="chips" id="chips" role="group" aria-label="Situação"></div>
+          </div>
+          <p id="resumo" aria-live="polite">Carregando os canhotos…</p>
+          <table class="stack" id="tab" hidden>
+            <thead>
+              <tr>
+                <th class="ck">
+                  <label><input type="checkbox" id="todos" aria-label="Selecionar todos da lista" /></label>
+                </th>
+                <th><button data-s="fornecedor">Fornecedor e carga</button></th>
+                <th><button data-s="data">Data</button></th>
+                <th><button data-s="valor">Valor</button></th>
+                <th>Situação</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="corpo"></tbody>
+          </table>
+          <button id="mais" hidden>Mostrar mais</button>
+          <div id="vazio" hidden></div>
+        </div>
+      </section>
+      <section id="t-cadastro" hidden>
+        <div class="tit">
+          <h1>Adicionar canhoto</h1>
+        </div>
+        <div class="cad2">
+          <div id="casa">
+            <form id="form" autocomplete="off" novalidate>
+              <fieldset>
+                <legend>Identificação</legend>
+                <div class="g">
+                  <label>Data<input type="date" id="data" /></label>
+                  <label>N° da carga<input id="carga" inputmode="numeric" maxlength="30" /></label>
+                  <label class="w">Fornecedor<input id="fornecedor" list="lf" maxlength="100" /></label>
+                </div>
+              </fieldset>
+              <datalist id="lf"></datalist>
+              <fieldset class="descarga">
+                <legend>Descarga</legend>
+                <button type="button" id="abrePrecos2">Alterar valores</button>
+                <div class="g">
+                  <label
+                    ><span id="p-paletes">Paletes</span
+                    ><input type="number" id="paletes" min="0" step="1" inputmode="numeric"
+                  /></label>
+                  <label
+                    ><span id="p-refeitos">Palete refeito</span
+                    ><input type="number" id="refeitos" min="0" step="1" inputmode="numeric"
+                  /></label>
+                  <label
+                    ><span id="p-batidas">Carga batida</span
+                    ><input type="number" id="batidas" min="0" step="1" inputmode="numeric"
+                  /></label>
+                  <label
+                    ><span id="p-strech">Strechamento</span
+                    ><input type="number" id="strech" min="0" step="1" inputmode="numeric"
+                  /></label>
+                  <label class="w">Observação<input id="obs" maxlength="300" /></label>
+                </div>
+              </fieldset>
+              <fieldset id="baixa" hidden>
+                <legend>Pagamento e retirada</legend>
+                <div class="g">
+                  <label>Pago e retirado em<input type="date" id="pagoEm" /></label>
+                </div>
+              </fieldset>
+              <div class="tot"><span>Valor total</span><output id="total">R$ 0,00</output></div>
+              <div class="acts">
+                <button class="p" id="salvar" disabled>Adicionar</button
+                ><button type="button" id="cancelar" hidden>Cancelar</button
+                ><button type="button" id="excluir" hidden>Excluir</button>
+              </div>
+              <p class="msg" id="fmsg" role="alert" hidden></p>
+            </form>
+          </div>
+          <aside aria-label="Prévia do canhoto">
+            <div class="tk">
+              <div class="tkt">
+                <span>Canhoto retido</span><b>Carga <span id="vCarga">–</span></b>
+              </div>
+              <dl>
+                <div>
+                  <dt>Fornecedor</dt>
+                  <dd id="v_fornecedor">–</dd>
+                </div>
+                <div class="h">
+                  <dt>Data</dt>
+                  <dd id="vData">–</dd>
+                </div>
+                <div class="h">
+                  <dt>Vencimento</dt>
+                  <dd id="vVence">–</dd>
+                </div>
+              </dl>
+              <div class="tkb">
+                <ul id="vItens"></ul>
+                <p><span>A receber</span><b id="vTotal">R$ 0,00</b></p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <div id="sel" hidden>
+      <p id="selTxt"></p>
+      <button id="limpa">Limpar</button><button class="y" id="darBaixa">Dar baixa</button>
+    </div>
+    <dialog id="dEd" aria-labelledby="det"><h2 id="det">Editar canhoto</h2></dialog>
+    <dialog id="dBaixa" aria-labelledby="dbt">
+      <form id="fBaixa" autocomplete="off">
+        <h2 id="dbt">Dar baixa</h2>
+        <p class="hint">Confirme que os canhotos foram pagos e entregues.</p>
+        <ul id="bLista"></ul>
+        <p class="msg" id="bAviso" hidden></p>
+        <div class="g">
+          <label>Data<input type="date" id="bData" required /></label>
+        </div>
+        <p class="msg" id="bErro" role="alert" hidden></p>
+        <div class="acts">
+          <button class="p" id="bOk">Confirmar pagamento</button><button type="button" data-fecha>Cancelar</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="dPrint" aria-labelledby="dpp">
+      <h2 id="dpp">Print da tela</h2>
+      <img id="pImg" alt="Imagem da tela" />
+      <p class="msg" id="pMsg" role="status" hidden></p>
+      <div class="acts">
+        <button class="p" id="pBaixa">Baixar imagem</button><button id="pCopia">Copiar imagem</button
+        ><button data-fecha>Fechar</button>
+      </div>
+    </dialog>
+    <dialog id="dPrecos" aria-labelledby="dpt">
+      <form id="fPrecos">
+        <h2 id="dpt">Valores da descarga</h2>
+        <p class="hint">Os novos valores valem para os próximos cadastros.</p>
+        <div class="g">
+          <label>Palete (R$)<input type="number" id="v-paletes" min="0" step="0.01" required /></label
+          ><label>Palete refeito (R$)<input type="number" id="v-refeitos" min="0" step="0.01" required /></label
+          ><label>Carga batida (R$)<input type="number" id="v-batidas" min="0" step="0.01" required /></label
+          ><label>Strechamento (R$)<input type="number" id="v-strech" min="0" step="0.01" required /></label>
+        </div>
+        <label class="ch"><input type="checkbox" id="pAplica" /><span id="pAplicaTxt"></span></label>
+        <p class="hint" id="pEfeito" aria-live="polite"></p>
+        <p class="msg" id="pErro" role="alert" hidden></p>
+        <div class="acts">
+          <button class="p" id="pOk">Salvar valores</button><button type="button" data-fecha>Cancelar</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" role="status" hidden><span></span><button id="desfaz" hidden>Desfazer</button></div>
+    <script src="lib/supabase.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/banco.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

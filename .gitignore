@@ -1,0 +1,7 @@
+# Dados da empresa não vão para o GitHub
+*.csv
+*.xlsx
+dados*.sql
+.env*
+.vercel
+.DS_Store
