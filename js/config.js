@@ -4,6 +4,6 @@
 // Nunca coloque aqui a chave "sb_secret_" nem a "service_role".
 
 window.CONFIG = {
-  supabaseUrl: '',
-  supabaseKey: '',
+  supabaseUrl: 'https://otynyjjscoatilybtqlr.supabase.co',
+  supabaseKey: 'sb_publishable_ZJPfiTMj0X6ciycU6N-cFA_otLXI7WA',
 };
